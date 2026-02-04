@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-K2QZKGJ9QQ"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-K2QZKGJ9QQ', {
+        send_page_view: false // We'll handle page views manually for SPA
+      });
+    </script>
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, user-scalable=no" />
+    <meta name="theme-color" content="#4f46e5" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#1f2937" media="(prefers-color-scheme: dark)" />
+    <meta name="description" content="Key Scale - Advanced music theory learning platform. Analyze songs, detect scales, explore chords, and master music theory with interactive tools and exercises. Perfect for musicians of all levels." />
+    <meta name="keywords" content="music theory, scale detection, chord analysis, song analysis, music learning, vocal range detector, piano visualizer, guitar visualizer, music education" />
+    <meta name="author" content="Key Scale Music Studio" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Key Scale" />
+    <link rel="apple-touch-icon" href="/icon-192.png" />
+    <link rel="apple-touch-startup-image" href="/splash.png" />
+    <link rel="manifest" href="/manifest.json" crossorigin="use-credentials" />
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://keyscale.in/" />
+    <meta property="og:title" content="Key Scale - Advanced Music Theory Learning Platform" />
+    <meta property="og:description" content="Master music theory with AI-powered analysis tools. Detect scales, analyze songs, and learn interactively." />
+    <meta property="og:image" content="https://images.unsplash.com/photo-1511379938547-c1f69419868d" />
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:url" content="https://keyscale.in/" />
+    <meta name="twitter:title" content="Key Scale - Advanced Music Theory Learning Platform" />
+    <meta name="twitter:description" content="Master music theory with AI-powered analysis tools. Detect scales, analyze songs, and learn interactively." />
+    <meta name="twitter:image" content="https://images.unsplash.com/photo-1511379938547-c1f69419868d" />
+    
+    <!-- Updated CSP to allow YouTube iframe, Razorpay, and Keyscale API -->
+  <meta http-equiv="Content-Security-Policy" content="
+  default-src 'self';
+  script-src 'self' 'unsafe-inline' 'unsafe-eval'
+    https://www.googletagmanager.com
+    https://maps.googleapis.com
+    https://maps.gstatic.com
+    https://api.razorpay.com
+    https://checkout.razorpay.com
+    https://s.ytimg.com
+    https://www.youtube.com        <!-- added to cover /s/player/... -->
+    https://www.youtube.com/iframe_api
+    https://www.youtube.com/player_api;
+  style-src 'self' 'unsafe-inline' https://fonts.googleapis.com;
+  img-src 'self' data: https: blob: https://maps.gstatic.com;
+  connect-src 'self'
+    https://fonts.googleapis.com
+    https://fonts.gstatic.com
+    https://www.googleapis.com
+    https://*.supabase.co
+    https://api.razorpay.com
+    https://checkout.razorpay.com
+    https://www.google-analytics.com
+    https://keyscale.in https://my-python-ffmpeg-app-12599408250.asia-south1.run.app; 
+  frame-src 'self'
+    https://www.youtube.com
+    https://youtube.com
+    https://www.google.com
+    https://api.razorpay.com
+    https://checkout.razorpay.com
+    https://maps.google.com
+    https://maps.googleapis.com
+    https://maps.gstatic.com;
+">
+
+    <title>Key Scale - Advanced Music Theory Learning Platform</title>
+    <script type="module" crossorigin src="/assets/index-BOfmyosl.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-Dby6XYZg.css">
+  <link rel="manifest" href="/manifest.webmanifest"></head>
+  <body>
+    <div id="root"></div>
+    <script>
+      // Check if the app is running in standalone mode (installed PWA)
+      if (window.matchMedia('(display-mode: standalone)').matches) {
+        // Track standalone mode in analytics
+        if (window.gtag) {
+          window.gtag('event', 'pwa_standalone', {
+            event_category: 'PWA',
+            event_label: 'App Running in Standalone Mode'
+          });
+        }
+      }
+    </script>
+  </body>
+</html>

@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">KeyScale</string>
+    <string name="title_activity_main">KeyScale</string>
+    <string name="package_name">app.keyscale.twa</string>
+    <string name="custom_url_scheme">app.keyscale.twa</string>
+</resources>
+ 

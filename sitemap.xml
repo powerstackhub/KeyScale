@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+        xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
+  <url>
+    <loc>https://keyscale.in/</loc>
+    <lastmod>2025-03-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1511379938547-c1f69419868d</image:loc>
+      <image:title>Music Theory Learning App</image:title>
+      <image:caption>Learn music theory with interactive tools and exercises</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://keyscale.in/scale-explorer</loc>
+    <lastmod>2025-03-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1514320291840-2e0a9bf2a9ae</image:loc>
+      <image:title>Scale Explorer</image:title>
+      <image:caption>Interactive scale visualization and exploration tool</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://keyscale.in/search</loc>
+    <lastmod>2025-03-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1516280440614-37939bbacd81</image:loc>
+      <image:title>Song Search</image:title>
+      <image:caption>Search and analyze songs with AI-powered music theory analysis</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://keyscale.in/learn</loc>
+    <lastmod>2025-03-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1511379938547-c1f69419868d</image:loc>
+      <image:title>Learn Music Theory</image:title>
+      <image:caption>Interactive music theory lessons and exercises</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://keyscale.in/vocal-detector</loc>
+    <lastmod>2025-03-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1516280440614-37939bbacd81</image:loc>
+      <image:title>Vocal Scale Detector</image:title>
+      <image:caption>AI-powered vocal range and scale detection</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://keyscale.in/piano-visualizer</loc>
+    <lastmod>2025-03-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://keyscale.in/guitar-visualizer</loc>
+    <lastmod>2025-03-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://keyscale.in/premium</loc>
+    <lastmod>2025-03-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+</urlset>

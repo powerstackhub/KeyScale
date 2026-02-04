@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "app.keyscale.twa",
+      "sha256_cert_fingerprints": [
+        "10:44:82:EC:FC:79:D0:46:06:2F:A2:7D:39:B6:E2:AE:A5:D2:91:52:B8:86:BE:A2:20:D5:F3:7D:03:0A:89:1E"
+      ]
+    }
+  }
+]

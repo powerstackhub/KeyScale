@@ -1,0 +1,57 @@
+{
+  "name": "KeyScale",
+  "short_name": "KeyScale",
+  "description": "Learn music theory with interactive tools and exercises",
+  "start_url": "/?source=pwa",
+  "id": "/?source=pwa",
+  "display": "standalone",
+  "display_override": ["window-controls-overlay"],
+  "background_color": "#ffffff",
+  "theme_color": "#4f46e5",
+  "orientation": "any",
+  "categories": ["education", "music"],
+  "prefer_related_applications": false,
+  "launch_handler": {
+    "client_mode": ["navigate-existing", "auto"]
+  },
+  "icons": [
+    {
+      "src": "/medium.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/medium.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "https://images.unsplash.com/photo-1511379938547-c1f69419868d?auto=format&fit=crop&w=1200",
+      "sizes": "1200x630",
+      "type": "image/jpeg",
+      "form_factor": "wide",
+      "label": "Music Theory Learning App"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Scale Explorer",
+      "url": "/scale-explorer",
+      "icons": [{ "src": "/medium.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Search Songs",
+      "url": "/search",
+      "icons": [{ "src": "/medium.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Learn",
+      "url": "/learn",
+      "icons": [{ "src": "/medium.png", "sizes": "192x192" }]
+    }
+  ]
+} 

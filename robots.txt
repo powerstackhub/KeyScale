@@ -1,0 +1,24 @@
+# Allow all web crawlers
+User-agent: *
+Allow: /
+
+# Sitemap location
+Sitemap: https://keyscale.in/sitemap.xml
+
+# Important pages to crawl
+Allow: /scale-explorer
+Allow: /search
+Allow: /learn
+Allow: /vocal-detector
+Allow: /piano-visualizer
+Allow: /guitar-visualizer
+Allow: /premium
+
+# Disallow private pages
+Disallow: /settings
+Disallow: /auth
+Disallow: /reset-password
+Disallow: /verify-email
+
+# Crawl-delay directive
+Crawl-delay: 1
